@@ -1,0 +1,53 @@
+= Atteindre 112 % =
+
+Les '''112 %''' correspondent à la progression d’une sauvegarde, pas à tous les succès du jeu. Le pourcentage s’affiche après la lecture de la tablette du Sens du Monde, dans le Temple de l’Œuf Noir.
+
+Voici les catégories à terminer. Une case représente une catégorie entière : ne la cochez qu’après avoir réalisé tous ses objectifs.
+
+* ☐ '''Boss du jeu de base — 14 %''' : Broken Vessel ; Brooding Mawlek ; The Collector ; Dung Defender ; False Knight ; Gruz Mother ; Hornet Protector ; Hornet Sentinel ; Mantis Lords ; Nosk ; Soul Master ; Traitor Lord ; Uumuu ; Watcher Knights.
+
+* ☐ '''Charmes — 40 %''' : Wayward Compass ; Gathering Swarm ; Stalwart Shell ; Soul Catcher ; Shaman Stone ; Soul Eater ; Dashmaster ; Sprintmaster ; Grubsong ; Grubberfly’s Elegy ; Fragile Heart ou Unbreakable Heart ; Fragile Greed ou Unbreakable Greed ; Fragile Strength ou Unbreakable Strength ; Spell Twister ; Steady Body ; Heavy Blow ; Quick Slash ; Longnail ; Mark of Pride ; Fury of the Fallen ; Thorns of Agony ; Baldur Shell ; Flukenest ; Defender’s Crest ; Glowing Womb ; Quick Focus ; Deep Focus ; Lifeblood Heart ; Lifeblood Core ; Joni’s Blessing ; Hiveblood ; Spore Shroom ; Sharp Shadow ; Shape of Unn ; Nailmaster’s Glory ; Weaversong ; Dream Wielder ; Dreamshield ; Grimmchild ou Carefree Melody ; Kingsoul complet ou Void Heart.
+
+* ☐ '''Capacités et marque — 14 %''' : Mothwing Cloak — Manteau des ailes de papillon ; Mantis Claw — Griffe de mante ; Crystal Heart — Cœur de cristal ; Monarch Wings — Ailes du monarque ; Isma’s Tear — Larme d’Isma ; Shade Cloak — Cape des ombres ; King’s Brand — Marque du roi.
+
+* ☐ '''Sorts et améliorations — 6 %''' : Vengeful Spirit — Esprit vengeur ; Shade Soul — Âme d’ombre ; Desolate Dive — Élan ravageur ; Descending Dark — Ténèbres descendantes ; Howling Wraiths — Esprits hurleurs ; Abyss Shriek — Cri des Abysses.
+
+* ☐ '''Améliorations de l’aiguillon — 4 %''' : Sharpened Nail — 250 Géos ; Channelled Nail — 800 Géos et 1 Minerai pâle ; Coiled Nail — 2 000 Géos et 2 Minerais pâles ; Pure Nail — 4 000 Géos et 3 Minerais pâles.
+
+* ☐ '''Arts de l’aiguillon — 3 %''' : Cyclone Slash — technique enseignée par Mato ; Dash Slash — technique enseignée par Oro ; Great Slash — technique enseignée par Sheo.
+
+* ☐ '''Masques supplémentaires — 4 %''' : Premier masque supplémentaire — 4 fragments au total ; Deuxième masque supplémentaire — 8 fragments au total ; Troisième masque supplémentaire — 12 fragments au total ; Quatrième masque supplémentaire — les 16 fragments.
+
+* ☐ '''Réceptacles d’Âme supplémentaires — 3 %''' : Premier réceptacle — 3 fragments au total ; Deuxième réceptacle — 6 fragments au total ; Troisième réceptacle — les 9 fragments.
+
+* ☐ '''Rêveurs — 3 %''' : Herrah la Bête ; Lurien le Veilleur ; Monomon l’Érudite.
+
+* ☐ '''Aiguillon des Rêves et Essence — 3 %''' : Obtenir l’Aiguillon des Rêves ; Éveiller l’Aiguillon des Rêves auprès de la Voyante à 1 800 Essences ; Écouter les derniers mots de la Voyante à 2 400 Essences.
+
+* ☐ '''Guerriers des rêves — 7 %''' : Elder Hu ; Galien ; Gorb ; Markoth ; Marmu ; No Eyes ; Xero.
+
+* ☐ '''Colisée des Fous — 3 %''' : Épreuve du Guerrier ; Épreuve du Conquérant ; Épreuve du Fou.
+
+* ☐ '''Troupe Grimm — 2 % supplémentaires''' : Battre Troupe Master Grimm ; Battre Nightmare King Grimm OU bannir la Troupe.
+
+* ☐ '''Lifeblood — 1 %''' : Battre Hive Knight.
+
+* ☐ '''Godmaster — 5 %''' : Récupérer le Godtuner auprès de la Chercheuse de Dieux ; Réussir le Panthéon du Maître ; Réussir le Panthéon de l’Artiste ; Réussir le Panthéon du Sage ; Réussir le Panthéon du Chevalier.
+
+== À retenir ==
+
+* Les 40 emplacements de charmes comptent pour 40 %, même lorsque certaines formes sont remplacées.
+* Les quatre premiers Panthéons comptent ; le Panthéon d’Hallownest n’est pas nécessaire aux 112 %.
+* Les succès de vitesse et d’Âme d’acier sont des objectifs séparés.
+* Pour cocher une case, remplacez ☐ par ☑ dans l’éditeur. Ces symboles ne sont pas cliquables et le suivi est partagé avec les autres lecteurs.
+
+Le détail des objectifs et de leurs conditions est disponible dans la source ci-dessous.
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Completion_(Hollow_Knight) Hollow Knight Wiki — Fandom]
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
