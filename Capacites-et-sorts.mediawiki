@@ -1,0 +1,110 @@
+= Capacités, sorts et arts de l’aiguillon =
+
+Quand un passage semble impossible à franchir, il manque souvent une capacité. Les sorts servent surtout au combat, mais certains cassent aussi des sols ou permettent d’atteindre une amélioration.
+
+Les noms anglais sont indiqués avec leur nom français quand celui-ci est utile pour se repérer. Les commandes sont décrites par leur action, car les touches changent selon la plateforme et les réglages.
+
+'''Attention : cette page indique où récupérer les pouvoirs, y compris ceux de fin de partie.'''
+
+== Les capacités de déplacement ==
+
+{| border="1" cellpadding="6"
+! Capacité !! Utilité !! Obtention
+|-
+| [https://hollowknight.fandom.com/wiki/Mothwing_Cloak Manteau des ailes de papillon — Mothwing Cloak] || Permet une ruée au sol ou dans les airs. || Sur un Réceptacle, dans l’arène de Hornet à Greenpath après sa défaite.
+|-
+| [https://hollowknight.fandom.com/wiki/Mantis_Claw Griffe de mante — Mantis Claw] || Permet de glisser sur les murs et de sauter depuis ceux-ci. || Dans le village des Mantes ; le combat contre les trois sœurs n’est pas nécessaire pour la prendre.
+|-
+| [https://hollowknight.fandom.com/wiki/Crystal_Heart Cœur de cristal — Crystal Heart] || Lance une longue ruée horizontale après un temps de charge. || Sur un ancien golem minier, au bout d’un parcours de plateformes de Mont Cristal.
+|-
+| [https://hollowknight.fandom.com/wiki/Monarch_Wings Ailes du monarque — Monarch Wings] || Ajoute un second saut dans les airs. || Au Bassin Ancestral, après Broken Vessel.
+|-
+| [https://hollowknight.fandom.com/wiki/Isma%27s_Tear Larme d’Isma — Isma's Tear] || Protège de l’acide et permet de nager dedans. || Dans le bosquet d’Isma, aux Voies d’Eau Royales. Le chemin habituel passe par Dung Defender et demande le Cœur de cristal.
+|-
+| [https://hollowknight.fandom.com/wiki/Shade_Cloak Cape des ombres — Shade Cloak] || Améliore la ruée pour traverser les ennemis, leurs attaques et les barrières d’ombre. || À l’est des Abysses : activer le phare, traverser la mer de Vide et rejoindre la fontaine.
+|}
+
+
+Le Cœur de cristal ne remplace pas la ruée ordinaire : il faut charger son départ, puis il continue en ligne droite jusqu’à l’arrêt ou à un obstacle. La Cape des ombres demande un temps de recharge ; toutes les ruées successives ne permettent donc pas de traverser une attaque.
+
+La '''Marque du roi''' est un objet d’accès plutôt qu’un mouvement. Elle ouvre les Abysses et figure sur [[Objets|la page des objets]].
+
+== Se soigner avec l’Âme ==
+
+La '''concentration''' est disponible dès le début. En maintenant la commande de soin, le Chevalier dépense de l’Âme pour restaurer un masque. Il récupère cette ressource en frappant les ennemis à l’aiguillon, sur certains totems ou avec l’Aiguillon des Rêves lorsque la cible le permet.
+
+Un soin ordinaire coûte '''33 Âmes'''. Quick Focus accélère le geste ; Deep Focus modifie la quantité soignée et sa durée. Spell Twister réduit le coût des sorts offensifs, '''pas celui des soins'''.
+
+== Les six sorts offensifs ==
+
+Les sorts de base et leurs améliorations occupent trois familles. Une amélioration remplace son sort d’origine à l’usage, mais les deux acquisitions comptent pour la progression.
+
+{| border="1" cellpadding="6"
+! Sort !! Effet !! Obtention
+|-
+| [https://hollowknight.fandom.com/wiki/Vengeful_Spirit Esprit vengeur — Vengeful Spirit] || Projectile horizontal qui traverse les ennemis. || Donné par le Chaman Escargot au Mont Ancestral, dans les Forgotten Crossroads.
+|-
+| [https://hollowknight.fandom.com/wiki/Shade_Soul Âme d’ombre — Shade Soul] || Version renforcée du projectile, qui traverse aussi les obstacles. || Sanctuaire de l’Âme : ouvrir la porte avec la Clé élégante et battre le Soul Warrior.
+|-
+| [https://hollowknight.fandom.com/wiki/Desolate_Dive Élan ravageur — Desolate Dive] || Plonge vers le sol, blesse les ennemis et brise certains sols fragiles. || Récompense du combat contre Soul Master dans la Cité des Larmes.
+|-
+| [https://hollowknight.fandom.com/wiki/Descending_Dark Ténèbres descendantes — Descending Dark] || Amélioration du plongeon, avec des ondes de choc plus puissantes. || Sur un chaman au Mont Cristallisé, dans Crystal Peak.
+|-
+| [https://hollowknight.fandom.com/wiki/Howling_Wraiths Esprits hurleurs — Howling Wraiths] || Attaque au-dessus du Chevalier, utile contre les ennemis en hauteur. || Mont Luxuriant, à Fog Canyon, près de l’accès aux Jardins de la Reine.
+|-
+| [https://hollowknight.fandom.com/wiki/Abyss_Shriek Cri des Abysses — Abyss Shriek] || Amélioration des Esprits hurleurs, avec plusieurs impacts. || Lancer Howling Wraiths sur le piédestal de la salle au sud-ouest des Abysses.
+|}
+
+
+* '''Projectile''' : lancer un sort sans maintenir haut ou bas.
+* '''Plongeon''' : maintenir bas pendant le lancement.
+* '''Cri''' : maintenir haut pendant le lancement.
+
+Un sort offensif coûte '''33 Âmes''', ou '''24 avec Spell Twister'''. Les plongeons donnent aussi un court répit face aux dégâts ; ils ne servent donc pas seulement à casser les sols.
+
+== Les pouvoirs des rêves ==
+
+{| border="1" cellpadding="6"
+! Pouvoir !! Utilité !! Obtention
+|-
+| [https://hollowknight.fandom.com/wiki/Dream_Nail Aiguillon des Rêves] || Lit certaines pensées, récupère de l’Âme et donne accès aux rêves et à l’Essence. || Après le mémorial des Rêveurs au Repos Éternel.
+|-
+| [https://hollowknight.fandom.com/wiki/Dream_Nail Aiguillon des Rêves éveillé] || Ouvre des souvenirs protégés, dont celui qui mène au Palais Blanc. || Retourner auprès de la Voyante avec 1 800 Essences.
+|-
+| [https://hollowknight.fandom.com/wiki/Dreamgate Porte des Rêves] || Pose un point de retour ; chaque téléportation coûte une Essence. Certains lieux l’interdisent. || Récompense de la Voyante à 900 Essences.
+|-
+| [https://hollowknight.fandom.com/wiki/World_Sense Sens du Monde] || Affiche le pourcentage de partie dans l’inventaire. || Lire la tablette près du banc du Temple de l’Œuf Noir, après avoir levé les trois sceaux.
+|}
+
+
+Pour la Porte des Rêves, maintenir '''bas''' avec la commande de l’Aiguillon des Rêves pose le point de retour ; maintenir '''haut''' permet de s’y téléporter. Certains lieux n’autorisent ni la pose ni l’utilisation de la porte.
+
+L’Essence sert aux récompenses de la Voyante. Les seuils importants pour le compteur sont l’éveil à '''1 800''' et ses derniers mots à '''2 400'''.
+
+== Les trois arts de l’aiguillon ==
+
+Les maîtres Mato, Oro et Sheo enseignent chacun une technique. Elles demandent de charger l’attaque en maintenant sa commande et ne consomment pas d’Âme.
+
+{| border="1" cellpadding="6"
+! Technique !! Maître et lieu !! Commande
+|-
+| [https://hollowknight.fandom.com/wiki/Cyclone_Slash Cyclone Slash] || Mato — Falaises Hurlantes, gratuitement. || Charger l’attaque, puis relâcher en maintenant haut ou bas. Appuyer à nouveau sur attaque prolonge la rotation.
+|-
+| [https://hollowknight.fandom.com/wiki/Dash_Slash Dash Slash] || Oro — Frontières du Royaume : 800 Géos. || Charger, faire une ruée et relâcher l’attaque pendant celle-ci.
+|-
+| [https://hollowknight.fandom.com/wiki/Great_Slash Great Slash] || Sheo — Greenpath, gratuitement. || Charger l’aiguillon, puis relâcher sans effectuer de ruée ni maintenir haut ou bas.
+|}
+
+
+Une fois les trois techniques apprises, retourner voir Sly permet d’obtenir '''Nailmaster’s Glory''', qui accélère leur charge.
+
+
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Category:Spells_and_Abilities_(Hollow_Knight) Hollow Knight Wiki — Fandom]
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
