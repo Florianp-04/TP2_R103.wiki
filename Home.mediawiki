@@ -1,0 +1,25 @@
+= Wiki Hollow Knight =
+
+Bienvenue sur le wiki du '''TP2_R103'''. Nous y présentons les personnages, les lieux et les principales mécaniques de ''Hollow Knight''.
+
+== Découvrir le jeu ==
+
+* [[Chevalier|Le Chevalier]] et [[Hornet|Hornet]] : les deux personnages au centre de l’aventure.
+* [[PNJ|Les PNJ]] : les habitants et les services que l’on rencontre.
+* [[Zone|Les zones]] : un résumé des lieux à explorer.
+* [[Boss|Les boss]] : les combats et une difficulté indicative.
+* [[Lore|L’histoire d’Hallownest]] : quelques repères pour comprendre le royaume.
+
+== Préparer sa progression ==
+
+* [[Charmes|Charmes]] : une sélection et leurs effets.
+* [[Capacites-et-sorts|Capacités et sorts]] : les pouvoirs du Chevalier.
+* [[Objets|Objets]] : les principales familles d’objets.
+* [[100%|Succès]] : la liste PC/Xbox à suivre.
+* [[112%|112 %]] : les objectifs du compteur de progression.
+
+'''Attention aux révélations sur l’histoire et la fin du jeu.''' Ce wiki donne des repères ; les sources Fandom permettent d’approfondir les sujets.
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Hollow_Knight_Wiki Hollow Knight Wiki — Fandom]
