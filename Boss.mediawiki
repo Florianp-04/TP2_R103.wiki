@@ -1,0 +1,80 @@
+= Les boss de Hollow Knight =
+
+Les combats de boss dans Hollow Knight font partie des moments les plus difficile et important de ''Hollow Knight''. Certains bloquent le passage, d'autres sont caché dans des zones secrètes. Pour chaque boss, il faut apprendre en fonction de sa difficulté tout ses paternes. Evidemment, pour chaque boss il faut compter plusieur mort et beaucoup d'essayes.
+
+Cette page regroupe les 47 boss du jeu, variantes et contenus additionnels compris. Pour chaque boss il y aura une note de difficulté. Les noms anglais sont conservés pour une question de facilité.
+
+'''Disclamer : Contient des spoils, attention.'''
+
+== Les boss ==
+
+* '''Broken Vessel''' — Ce boss est un ancien vaisseau qui a été corrompus. Ses bonds et ses charges sont assez prévisible. 5/10
+* '''Brooding Mawlek''' — Une créature solitaire qui crache de l'Infection autour d'elle et met des coups de griffe. 5/10
+* '''Brothers Oro & Mato''' — Deux frères maître de l'aiguillon. Un deux contre un exigeant. 7/10
+* '''The Collector''' — Un collectionneur qui pour attaquer libère les créatures capturé dans des bocaux. 5/10
+* '''Crystal Guardian''' — Un mineur dans la mine de cristal qui défend son banc à coups de lasers. 3/10
+* '''Dung Defender''' — Ce chevalier se bat en lançant des boules de bouse et en surgissant du sol. 4/10
+* '''False Knight''' — Une énorme armure, une grosse masse, le premier vrai boss du jeu. Plutôt simple, même sans capacités. 2/10
+* '''Flukemarm''' — Une créature suspendue qui laisse ses enfants attaquer à sa place. Ce boss doit être battu vite avant qu'ils ne soient trop nombreux. 3/10
+* '''God Tamer''' — Une guerrière accompagnée de sa bête, rencontrée au terme de l'Épreuve du Fou (dernière épreuve du Colisée des fous). 6/10
+* '''Great Nailsage Sly''' — Le maître de l'aiguillon qui a tout appris au frères maîtres et a Sheo. Malgrès sa petite taille, a de grandes attaques très puissante. 8/10
+* '''Troupe Master Grimm''' — Un adversaire élégant avec des attaques très variés qui rendent le combat tout aussi élégant. 7/10
+* '''Gruz Mother''' — Une grosse créature volante qui rebondit sur tout les murs. 1/10
+* '''Hive Knight''' — Le protecteur de la Ruche, au service de la reine. 6/10
+* '''The Hollow Knight''' — Le prisonnier du Temple de l'Œuf Noir. Le boss de fin du jeu, le Hollow Knight ! 6/10
+* '''Hornet Protector''' — La première rencontre avec Hornet (demi-soeur du héros), elle nous met à l'épreuve pour essayer de nous arrêter dans notre quête. 4/10
+* '''Mantis Lords''' — Trois sœurs qui défendent leur village. Leurs attaques précises donnent un combat exigeant, mais très lisible. La musique de ce combat fait partie des meilleur du jeu. 5/10
+* '''Massive Moss Charger''' — Une masse de mousse qui fonce sur tout ce qui approche. 2/10
+* '''Nosk''' — Un prédateur qui attire ses proies en prenant une apparence familière. 5/10
+* '''Oblobbles''' — Deux créatures volantes qui remplissent l'arène du colisée des fous de projectiles. Lorsque un des deux meurt, le second devient bien plus agressif. 6/10
+* '''Paintmaster Sheo''' — Le maître qui a remplacé l'aiguillon par le pinceau. 6/10
+* '''The Radiance''' — Simplement le dieu de l'univers de Hallownest. Elle est a l'origine de l'infection. Ses rayons et ses projectiles transforment le combat en un défi extrêmement difficile. 9/10
+* '''Soul Master''' — Le maître du Sanctuaire de l'Âme, il alterne téléportations, orbes et plongeons soudains. 6/10
+* '''Soul Warrior''' — Un combattant du Sanctuaire qui mêle attaques à l'aiguillon et pouvoirs liés à l'Âme. 4/10
+* '''Traitor Lord''' — Un seigneur mante gagné par l'Infection. Ses charges punissent vite les esquives mal placées. 7/10
+* '''Uumuu''' — Une immense méduse électrique dont il faut percer la protection avant de pouvoir l'atteindre. 5/10
+* '''Vengefly King''' — Un prédateur volant qui attaque en piqué et appelle des renforts. 1/10
+* '''Watcher Knights''' — Des gardiens qui se réveillent les uns après les autres. Leurs roulades deviennent dangereuses lorsqu'elles se croisent. 8/10
+* '''Zote the Mighty''' — Beaucoup de discours pour bien peu de menace : au Colisée des fous, son arme ne peut même pas infliger de dégâts.  0/10
+
+== Les guerriers des rêves ==
+
+Ces esprits peuvent être défiés avec l'Aiguillon des Rêves. Leur défaite permet de récupérer de l'Essence.
+
+* '''Elder Hu''' — Un ancien sage qui fait tomber des anneaux sur l'arène. 3/10
+* '''Galien''' — Un guerrier avec une faux tournoyante qui poursuit ses adversaires. 5/10
+* '''Gorb''' — Un esprit flottant, il projette des pointes autour de lui. 2/10
+* '''Markoth''' — Un combattant protégé par un bouclier tournoyant, il attaque à distance. 6/10
+* '''Marmu''' — Une petite gardienne qui rebondit sans relâche vers le Chevalier. 4/10
+* '''No Eyes''' — Un esprit accompagné d'un chant inquiétant et de silhouettes qui traversent la salle. 4/10
+* '''Xero''' — Un guerrier suspendu au-dessus de sa tombe, entouré d'aiguillons qu'il lance à distance. 3/10
+
+== Les variantes et les combats avancés ==
+
+Ces rencontres reprennent un adversaire connu ou en proposent une version plus exigeante. Certaines se déroulent dans les rêves, d'autres se trouvent dans Hallownest ou à Godhome.
+
+* '''Absolute Radiance''' — Une version de la Radiance poussée à son extrême, au sommet du Panthéon d'Hallownest. 10/10
+* '''Enraged Guardian''' — Le Gardien de Cristal revient avec des attaques plus rapides et plus douloureuses. 5/10
+* '''Failed Champion''' — Le Faux Chevalier devient un adversaire beaucoup plus vif dans ce combat de rêve. 7/10
+* '''Grey Prince Zote''' — Un Zote fantasmé, puissant et imprévisible. Ses maladresses deviennent cette fois vraiment dangereuses. 8/10
+* '''Hornet Sentinel''' — Hornet revient avec de nouveaux pièges et un rythme plus soutenu. Ce combat a lieux au frontières du royaume. 7/10
+* '''Lost Kin''' — Une version onirique de Broken Vessel, nettement plus pressante, ses attaques s'enchaine en boucle ne laissant absolument aucun répit. 7/10
+* '''Nightmare King Grimm''' — Le duel avec Grimm devient une chorégraphie impitoyable où chaque erreur coûte cher. 9/10
+* '''Pure Vessel''' — Une version du Réceptacle qui déploie toute sa maîtrise de l'aiguillon et de l'Âme. 9/10
+* '''Sisters of Battle''' — Les trois Seigneurs Mantes attaquent ensemble. Le rythme du premier duel prend une autre dimension. 8/10
+* '''Soul Tyrant''' — Le Maître de l'Âme accélère ses téléportations et ses enchaînements. 7/10
+* '''White Defender''' — Le rêve d'Ogrim fait revivre un chevalier au sommet de sa force. 7/10
+* '''Winged Nosk''' — Nosk prend son envol et oblige à surveiller les attaques venues du ciel. 6/10
+
+== Deux faux boss ==
+
+Ces personnages ont droit à une mise en scène trompeuse, mais ne font pas partie des 47 combats.
+
+* '''The Hunter''' — Son apparence et son entrée en scène font craindre un duel, pourtant le Chasseur ne nous affronte pas et nous donne son journal de chasse.
+* '''Tiso''' — Son apparition à Godhome laisse espérer un combat, interrompu avant même de commencer.
+
+== Sources ==
+
+* [https://hollowknight.fandom.com/wiki/Category:Bosses_(Hollow_Knight) Catégorie des boss — Hollow Knight Wiki sur Fandom]
+* [https://hollowknight.wiki/w/Bosses_(Hollow_Knight) Liste des boss — Hollow Knight Wiki]
+* [https://hollowknight.wiki/w/Hall_of_Gods Hall of Gods — Hollow Knight Wiki]
