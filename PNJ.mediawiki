@@ -1,127 +1,132 @@
-'''NPCs (Hollow Knight)''' regroupe les personnages non-joueurs de ''Hollow Knight'', classés par catégorie, tels qu'ils sont présentés sur le [https://hollowknight.fandom.com/wiki/Category:NPCs_(Hollow_Knight) Hollow Knight Wiki], les noms sont conservés en anglais pour des raisons de simplicité.
+= Les personnages non joueurs =
 
-__TOC__
+Les PNJ donnent des repères sur Hallownest, vendent de l’équipement ou font avancer une quête. Plusieurs se déplacent pendant l’aventure ; revenir dans un lieu déjà visité peut donc donner de nouveaux dialogues.
 
-== Merchants ==
-NPCs qui offrent des services ou des biens au Knight en échange de Geo ou d'autres objets.
+Cette page reprend les personnages présentés dans la version du projet, avec leurs rôles précisés. Les noms anglais sont conservés pour retrouver facilement leurs pages Fandom.
 
-{| class="wikitable sortable"
-! NPC !! Rôle
+'''Attention : certaines descriptions révèlent des choix de quête et le destin de personnages.'''
+
+== Marchands et services ==
+
+{| border="1" cellpadding="6"
+! Personnage !! Ce qu’il propose
 |-
-| '''Charm Lover Salubra''' || Vend des charms et des emplacements de charms supplémentaires
+| [https://hollowknight.fandom.com/wiki/Salubra Charm Lover Salubra] || Vend des charmes, des encoches et sa Bénédiction dans les Forgotten Crossroads.
 |-
-| '''Confessor Jiji''' || Marchand / confesseur
+| [https://hollowknight.fandom.com/wiki/Confessor_Jiji Confessor Jiji] || Rappelle l’Ombre contre un Œuf rance, dans la grotte de Dirtmouth.
 |-
-| '''Divine''' || Personnage lié à Grimm Troupe (contenu ''Grimm Troupe'')
+| [https://hollowknight.fandom.com/wiki/Divine Divine] || Transforme les charmes fragiles en versions incassables, contre des Géos.
 |-
-| '''Iselda''' || Vend des cartes et du matériel de cartographie
+| [https://hollowknight.fandom.com/wiki/Iselda Iselda] || Vend les outils de cartographie et les cartes que Cornifer ne propose plus.
 |-
-| '''Leg Eater''' || Répare les Fragile charms
+| [https://hollowknight.fandom.com/wiki/Leg_Eater Leg Eater] || Vend et répare les trois charmes fragiles dans les Fungal Wastes.
 |-
-| '''Little Fool''' || Marchand lié au Colosseum of Fools
+| [https://hollowknight.fandom.com/wiki/Little_Fool Little Fool] || Fait payer l’accès aux épreuves du Colisée des Fous.
 |-
-| '''Millibelle the Banker''' || Banquière du royaume
+| [https://hollowknight.fandom.com/wiki/Millibelle Millibelle the Banker] || Propose de garder des Géos à Fog Canyon. Sa petite banque réserve une surprise.
 |-
-| '''Nailsmith''' || Améliore le Nail du Knight
+| [https://hollowknight.fandom.com/wiki/Nailsmith Nailsmith] || Améliore l’aiguillon dans la Cité des Larmes.
 |-
-| '''Relic Seeker Lemm''' || Rachète les relics contre des Geo
+| [https://hollowknight.fandom.com/wiki/Relic_Seeker_Lemm Relic Seeker Lemm] || Rachète les reliques trouvées dans le royaume.
 |-
-| '''Sly''' || Marchand de Dirtmouth aux articles variés
+| [https://hollowknight.fandom.com/wiki/Sly Sly] || Vend de l’équipement à Dirtmouth ; sa clé permet de compléter sa boutique.
 |-
-| '''Steel Soul Jinn''' || Marchand spécifique
+| [https://hollowknight.fandom.com/wiki/Steel_Soul_Jinn Steel Soul Jinn] || Remplace Jiji en mode Âme d’acier et achète les Œufs rances.
 |-
-| '''The Last Stag''' || Assure le transport entre les stations
+| [https://hollowknight.fandom.com/wiki/The_Last_Stag The Last Stag] || Assure le transport entre les stations de Coléoptère ouvertes.
 |-
-| '''Tuk''' || Marchand des Royal Waterways
+| [https://hollowknight.fandom.com/wiki/Tuk Tuk] || Vend des Œufs rances dans les Voies d’Eau Royales.
 |}
 
-== Nailmasters ==
-Maîtres légendaires des Nail Arts, prêts à transmettre leur savoir à de nouveaux élèves.
 
-{| class="wikitable"
-! NPC !! Technique enseignée
+== Les maîtres de l’aiguillon ==
+
+{| border="1" cellpadding="6"
+! Maître !! Technique !! Lieu
 |-
-| '''Nailmaster Mato''' || Cyclone Slash
+| [https://hollowknight.fandom.com/wiki/Mato Mato] || Cyclone Slash || Falaises Hurlantes
 |-
-| '''Nailmaster Oro''' || Dash Slash
+| [https://hollowknight.fandom.com/wiki/Oro Oro] || Dash Slash || Frontières du Royaume
 |-
-| '''Nailmaster Sheo''' || Great Slash
+| [https://hollowknight.fandom.com/wiki/Sheo Sheo] || Great Slash || Greenpath
 |}
 
-== Wanderers ==
-NPCs que l'on croise à plusieurs endroits et qui se déplacent à travers Hallownest.
 
-{| class="wikitable"
-! NPC !! Description
+Les commandes et le prix éventuel sont indiqués sur [[Capacites-et-sorts|Capacités et sorts]].
+
+== Voyageurs ==
+
+{| border="1" cellpadding="6"
+! Personnage !! Rôle
 |-
-| '''Cloth''' || Aventurière rencontrée au fil du voyage
+| [https://hollowknight.fandom.com/wiki/Cloth Cloth] || Une aventurière dont le courage se construit au fil des rencontres.
 |-
-| '''Cornifer''' || Cartographe de Hallownest
+| [https://hollowknight.fandom.com/wiki/Cornifer Cornifer] || Le cartographe que l’on retrouve en suivant ses feuilles et son fredonnement.
 |-
-| '''Hornet''' || Mystérieuse princesse-protectrice des ruines de Hallownest, armée d'un Needle et d'un fil
+| [[Hornet|Hornet]] || Protège les ruines et met le Chevalier à l’épreuve avec son aiguille et son fil.
 |-
-| '''Mister Mushroom''' || Énigmatique champignon qui réapparaît à différents endroits
+| [https://hollowknight.fandom.com/wiki/Mr._Mushroom Mister Mushroom] || Un voyageur champignon dont les rencontres suivent un ordre particulier.
 |-
-| '''Quirrel''' || Explorateur croisé en de nombreux lieux
+| [https://hollowknight.fandom.com/wiki/Quirrel Quirrel] || Explore Hallownest avec une curiosité tranquille ; son passé rejoint celui de Monomon.
 |-
-| '''Tiso''' || Guerrier voyageur
+| [https://hollowknight.fandom.com/wiki/Tiso Tiso] || Un guerrier persuadé de trouver sa gloire au Colisée.
 |-
-| '''Zote the Mighty''' || Voyageur fanfaron (voir la section « Zote the Mighty » plus bas)
+| [https://hollowknight.fandom.com/wiki/Zote Zote the Mighty] || Un voyageur qui raconte des exploits bien éloignés de ses capacités.
 |}
 
-== Quest NPCs ==
-NPCs qui demandent au Knight de venir les chercher ou de leur rendre service.
 
-{| class="wikitable"
-! NPC !! Description
+== Personnages de quête ==
+
+{| border="1" cellpadding="6"
+! Personnage ou groupe !! Rôle
 |-
-| '''Bretta''' || NPC de quête
+| [https://hollowknight.fandom.com/wiki/Bretta Bretta] || Peut être secourue dans les Fungal Wastes, puis retrouvée à Dirtmouth.
 |-
-| '''Brumm''' || Membre de Grimm Troupe (contenu ''Grimm Troupe'')
+| [https://hollowknight.fandom.com/wiki/Brumm Brumm] || Un membre de la Troupe Grimm qui propose d’interrompre le rituel.
 |-
-| '''Dreamers''' || Les trois gardiens liés au sceau de Hallownest
+| [https://hollowknight.fandom.com/wiki/Nymm Nymm] || S’installe à Dirtmouth après le bannissement de la troupe et donne Carefree Melody.
 |-
-| '''Grey Mourner''' || Alias de Ze'mer (voir la section « The Five Great Knights » plus bas)
+| [https://hollowknight.fandom.com/wiki/Dreamers Dreamers] || Monomon, Lurien et Herrah maintiennent les sceaux du Temple de l’Œuf Noir.
 |-
-| '''Grubfather''' || Récompense le Knight pour les Grubs sauvés
+| [https://hollowknight.fandom.com/wiki/Grey_Mourner Grey Mourner] || La Pleureuse Grise, aussi appelée Ze’mer, confie la Fleur délicate.
 |-
-| '''Seer''' || Voyante qui collecte l'Essence
+| [https://hollowknight.fandom.com/wiki/Grubfather Grubfather] || Récompense le sauvetage des larves ; retourner le voir régulièrement permet de récupérer les gains.
 |-
-| '''The Godseeker''' || NPC du contenu ''Godmaster''
+| [https://hollowknight.fandom.com/wiki/Seer Seer] || La Voyante donne l’Aiguillon des Rêves et les récompenses liées à l’Essence.
 |-
-| '''The Hunter''' || Chasseur lié au Hunter's Journal
+| [https://hollowknight.fandom.com/wiki/The_Godseeker The Godseeker] || La Chercheuse de Dieux ouvre l’accès à Godhome une fois libérée.
 |-
-| '''Troupe Master Grimm''' || Chef de Grimm Troupe (contenu ''Grimm Troupe'')
+| [https://hollowknight.fandom.com/wiki/The_Hunter The Hunter] || Donne son Journal et, après les notes requises, la Marque du Chasseur.
+|-
+| [https://hollowknight.fandom.com/wiki/Grimm Troupe Master Grimm] || Dirige la troupe et fait avancer le rituel en échange de flammes.
 |}
 
-== Zote the Mighty ==
-Voyageur venu d'au-delà de Hallownest pour « tenir une promesse » qui s'avère être une promesse de gloire… pour lui-même. Il a baptisé son Nail ''Life Ender'', mais celui-ci est en shellwood et '''n'inflige aucun dégât'''. Il se prétend le plus grand guerrier du royaume alors qu'on le retrouve sans cesse coincé par des ennemis faibles.
 
-'''Où le croiser :'''
-# Sur le chemin de Greenpath, saisi par un Vengefly King (le sauver ou non change la suite)
-# À Dirtmouth, s'il a été sauvé
-# Dans un couloir menant aux storerooms de la City of Tears, où il ne reconnaît plus le Knight
-# Pris dans des toiles d'araignée à Deepnest
-# Au Colosseum of Fools, où il devient le boss de la première épreuve (achievement ''Rivalry'')
+Les choix concernant le Forgeron, Zote et la Troupe Grimm ne permettent pas d’obtenir tous les succès sur une seule sauvegarde. Ils sont signalés dans [[100%|la liste des succès]].
 
-== The Five Great Knights ==
-Protecteurs du royaume qui se tenaient sous le trône. Leurs noms et leurs visages semblent avoir été effacés de l'histoire. Quand le Knight arrive, trois d'entre eux sont morts ou disparus ; seuls Ogrim et Ze'mer sont encore en vie.
+== Le cas de Zote ==
 
-{| class="wikitable"
-! Great Knight !! Surnom !! Lieu / destin
-|-
-| '''Ze'mer''' || ''Grey Mourner'' (« mysterious Ze'mer ») || Resting Grounds. Originaire des « lands serene », elle pleure son amant mantis
-|-
-| '''Dryya''' || « Fierce Dryya » || Queen's Gardens, gardait la White Lady. Elle est tombée face aux Mantis Traitors
-|-
-| '''Isma''' || « Kindly Isma » || Isma's Grove, Royal Waterways. Son lien avec l'acide est suggéré
-|-
-| '''Hegemol''' || « Mighty Hegemol » || Seul dont le sort reste largement inconnu ; son armure a été volée
-|-
-| '''Ogrim''' || ''Dung Defender'' || Royal Waterways. Le plus loyal, lié par un serment
-|}
+Zote arrive de l’extérieur du royaume avec de grandes ambitions. Son arme, qu’il a appelée ''Life Ender'', ne lui permet pourtant pas de blesser le Chevalier au Colisée.
 
-== Crédits et licence ==
-* Informations issues du [https://hollowknight.fandom.com/ Hollow Knight Wiki], reformulées ici. Le contenu du wiki est publié sous licence '''CC BY-SA''' : conserver cette attribution en cas de réutilisation.
-* ''Hollow Knight'' est un jeu développé par '''Team Cherry'''. Page de fans, non officielle.
+On peut le sauver d’un Vengefly King à Greenpath, le croiser à Dirtmouth et près des entrepôts de la Cité des Larmes, puis le libérer à Deepnest. S’il a été secouru, on finit par le retrouver dans la première épreuve du Colisée. Le laisser mourir au premier sauvetage mène à un autre succès.
 
+
+
+== Crédits et sources ==
+
+* [https://hollowknight.fandom.com/wiki/Category%3ANPCs_(Hollow_Knight) Catégorie des PNJ du Hollow Knight Wiki sur Fandom]
+* [https://hollowknight.fandom.com/wiki/The_Five_Great_Knights Les cinq Grands Chevaliers]
+* [https://github.com/Florianp-04/TP2_R103/wiki/PNJ Page PNJ du projet, reprise et corrigée]
+* [https://www.fandom.com/licensing Attribution et licence du contenu Fandom — CC BY-SA, sauf indication contraire]
+
+''Hollow Knight'' est développé par Team Cherry. Ce wiki est un projet de fans, sans affiliation officielle.
+
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Category:Characters_(Hollow_Knight) Hollow Knight Wiki — Fandom]
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
