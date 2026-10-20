@@ -1,80 +1,147 @@
 = Les boss de Hollow Knight =
 
-Les combats de boss dans Hollow Knight font partie des moments les plus difficile et important de ''Hollow Knight''. Certains bloquent le passage, d'autres sont caché dans des zones secrètes. Pour chaque boss, il faut apprendre en fonction de sa difficulté tout ses paternes. Evidemment, pour chaque boss il faut compter plusieur mort et beaucoup d'essayes.
+Un boss demande souvent quelques essais avant que ses attaques deviennent lisibles. Certains gardent un passage obligatoire ; d’autres sont cachés ou réservés aux défis de fin de partie.
 
-Cette page regroupe les 47 boss du jeu, variantes et contenus additionnels compris. Pour chaque boss il y aura une note de difficulté. Les noms anglais sont conservés pour une question de facilité.
+Cette page reprend les '''47 boss et variantes''' du jeu, ainsi que deux fausses rencontres. Les noms anglais permettent de les retrouver dans Fandom et dans Godhome.
 
-'''Disclamer : Contient des spoils, attention.'''
+Les notes sur dix sont '''indicatives'''. Elles concernent une première victoire avec un équipement adapté, sans défi Radieux ni liens de Panthéon. Les notes de la page d’origine sont conservées ; elles ne prétendent pas donner un classement universel.
 
-== Les boss ==
+'''Attention : la liste révèle les adversaires de fin de partie.'''
 
-* '''Broken Vessel''' — Ce boss est un ancien vaisseau qui a été corrompus. Ses bonds et ses charges sont assez prévisible. 5/10
-* '''Brooding Mawlek''' — Une créature solitaire qui crache de l'Infection autour d'elle et met des coups de griffe. 5/10
-* '''Brothers Oro & Mato''' — Deux frères maître de l'aiguillon. Un deux contre un exigeant. 7/10
-* '''The Collector''' — Un collectionneur qui pour attaquer libère les créatures capturé dans des bocaux. 5/10
-* '''Crystal Guardian''' — Un mineur dans la mine de cristal qui défend son banc à coups de lasers. 3/10
-* '''Dung Defender''' — Ce chevalier se bat en lançant des boules de bouse et en surgissant du sol. 4/10
-* '''False Knight''' — Une énorme armure, une grosse masse, le premier vrai boss du jeu. Plutôt simple, même sans capacités. 2/10
-* '''Flukemarm''' — Une créature suspendue qui laisse ses enfants attaquer à sa place. Ce boss doit être battu vite avant qu'ils ne soient trop nombreux. 3/10
-* '''God Tamer''' — Une guerrière accompagnée de sa bête, rencontrée au terme de l'Épreuve du Fou (dernière épreuve du Colisée des fous). 6/10
-* '''Great Nailsage Sly''' — Le maître de l'aiguillon qui a tout appris au frères maîtres et a Sheo. Malgrès sa petite taille, a de grandes attaques très puissante. 8/10
-* '''Troupe Master Grimm''' — Un adversaire élégant avec des attaques très variés qui rendent le combat tout aussi élégant. 7/10
-* '''Gruz Mother''' — Une grosse créature volante qui rebondit sur tout les murs. 1/10
-* '''Hive Knight''' — Le protecteur de la Ruche, au service de la reine. 6/10
-* '''The Hollow Knight''' — Le prisonnier du Temple de l'Œuf Noir. Le boss de fin du jeu, le Hollow Knight ! 6/10
-* '''Hornet Protector''' — La première rencontre avec Hornet (demi-soeur du héros), elle nous met à l'épreuve pour essayer de nous arrêter dans notre quête. 4/10
-* '''Mantis Lords''' — Trois sœurs qui défendent leur village. Leurs attaques précises donnent un combat exigeant, mais très lisible. La musique de ce combat fait partie des meilleur du jeu. 5/10
-* '''Massive Moss Charger''' — Une masse de mousse qui fonce sur tout ce qui approche. 2/10
-* '''Nosk''' — Un prédateur qui attire ses proies en prenant une apparence familière. 5/10
-* '''Oblobbles''' — Deux créatures volantes qui remplissent l'arène du colisée des fous de projectiles. Lorsque un des deux meurt, le second devient bien plus agressif. 6/10
-* '''Paintmaster Sheo''' — Le maître qui a remplacé l'aiguillon par le pinceau. 6/10
-* '''The Radiance''' — Simplement le dieu de l'univers de Hallownest. Elle est a l'origine de l'infection. Ses rayons et ses projectiles transforment le combat en un défi extrêmement difficile. 9/10
-* '''Soul Master''' — Le maître du Sanctuaire de l'Âme, il alterne téléportations, orbes et plongeons soudains. 6/10
-* '''Soul Warrior''' — Un combattant du Sanctuaire qui mêle attaques à l'aiguillon et pouvoirs liés à l'Âme. 4/10
-* '''Traitor Lord''' — Un seigneur mante gagné par l'Infection. Ses charges punissent vite les esquives mal placées. 7/10
-* '''Uumuu''' — Une immense méduse électrique dont il faut percer la protection avant de pouvoir l'atteindre. 5/10
-* '''Vengefly King''' — Un prédateur volant qui attaque en piqué et appelle des renforts. 1/10
-* '''Watcher Knights''' — Des gardiens qui se réveillent les uns après les autres. Leurs roulades deviennent dangereuses lorsqu'elles se croisent. 8/10
-* '''Zote the Mighty''' — Beaucoup de discours pour bien peu de menace : au Colisée des fous, son arme ne peut même pas infliger de dégâts.  0/10
+== Boss ==
 
-== Les guerriers des rêves ==
+{| border="1" cellpadding="6"
+! Boss !! Description !! Difficulté
+|-
+| [https://hollowknight.fandom.com/wiki/Broken_Vessel Broken Vessel] || Un ancien Réceptacle animé par l’Infection. Il attaque avec des bonds, des charges et des projections. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Brooding_Mawlek Brooding Mawlek] || Crache de l’Infection autour de lui et frappe avec sa griffe quand on s’approche. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Brothers_Oro_%26_Mato Brothers Oro & Mato] || Deux frères maîtres de l’aiguillon. Quand le second rejoint le duel, il faut surveiller les deux côtés. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/The_Collector The Collector] || Brise ses bocaux pour libérer des créatures. Les éliminer rapidement évite de se faire déborder. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Crystal_Guardian Crystal Guardian] || Un mineur couvert de cristaux qui défend son banc en tirant des lasers. || 3/10
+|-
+| [https://hollowknight.fandom.com/wiki/Dung_Defender Dung Defender] || Lance des boules de bouse et disparaît sous terre avant de ressortir. || 4/10
+|-
+| [https://hollowknight.fandom.com/wiki/False_Knight False Knight] || Une grosse armure et une masse qui envoie des ondes au sol. Un des premiers grands combats. || 2/10
+|-
+| [https://hollowknight.fandom.com/wiki/Flukemarm Flukemarm] || Reste suspendue pendant que ses petits attaquent. Plus le combat dure, plus ils encombrent la salle. || 3/10
+|-
+| [https://hollowknight.fandom.com/wiki/God_Tamer God Tamer] || Une guerrière et sa bête, à la fin de l’Épreuve du Fou. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/Great_Nailsage_Sly Great Nailsage Sly] || Le petit marchand révèle son rôle de maître de l’aiguillon, avec une arme à la portée surprenante. || 8/10
+|-
+| [https://hollowknight.fandom.com/wiki/Troupe_Master_Grimm Troupe Master Grimm] || Ses attaques alternent avec des ouvertures courtes. Apprendre leur rythme aide beaucoup. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/Gruz_Mother Gruz Mother] || Une créature volante qui rebondit contre les murs et le sol. || 1/10
+|-
+| [https://hollowknight.fandom.com/wiki/Hive_Knight Hive Knight] || Le gardien de la Ruche, qui combat à l’aiguillon avec le soutien des abeilles. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/The_Hollow_Knight The Hollow Knight] || Le Réceptacle enfermé dans l’Œuf Noir. Sa défaite peut donner une première fin au jeu. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/Hornet_Protector Hornet Protector] || Le premier duel avec Hornet, à Greenpath. Elle utilise son aiguille, ses sauts et son fil. || 4/10
+|-
+| [https://hollowknight.fandom.com/wiki/Mantis_Lords Mantis Lords] || Les trois sœurs défendent leur village. Leurs attaques suivent des enchaînements précis, d’abord seules puis à deux. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Massive_Moss_Charger Massive Moss Charger] || Une masse de mousse qui charge ou saute à travers l’arène. || 2/10
+|-
+| [https://hollowknight.fandom.com/wiki/Nosk Nosk] || Attire ses proies avec une apparence familière avant de révéler sa véritable forme. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Oblobbles Oblobbles] || Deux créatures volantes projettent des tirs dans plusieurs directions. Le survivant devient plus agressif. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/Paintmaster_Sheo Paintmaster Sheo] || Son pinceau lance des attaques dont la couleur annonce la forme. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/The_Radiance The Radiance] || La puissance à l’origine de l’Infection. Elle mêle rayons, projectiles et plateformes de plus en plus étroites. || 9/10
+|-
+| [https://hollowknight.fandom.com/wiki/Soul_Master Soul Master] || Se téléporte, lance des orbes et plonge vers le sol au Sanctuaire de l’Âme. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/Soul_Warrior Soul Warrior] || Un combattant du Sanctuaire qui utilise l’aiguillon, les téléportations et l’Âme. || 4/10
+|-
+| [https://hollowknight.fandom.com/wiki/Traitor_Lord Traitor Lord] || Un seigneur mante infecté dont les charges demandent de bien placer ses esquives. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/Uumuu Uumuu] || Une méduse électrique qu’il faut rendre vulnérable avant de pouvoir la blesser. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Vengefly_King Vengefly King] || Charge en vol et appelle de petites créatures en renfort. || 1/10
+|-
+| [https://hollowknight.fandom.com/wiki/Watcher_Knights Watcher Knights] || Les gardiens se réveillent progressivement. Leurs roulades se croisent et compliquent les déplacements. || 8/10
+|-
+| [https://hollowknight.fandom.com/wiki/Zote_the_Mighty Zote the Mighty] || Au Colisée, son aiguillon ne fait aucun dégât. Il reste surtout fidèle à ses grands discours. || 0/10
+|}
 
-Ces esprits peuvent être défiés avec l'Aiguillon des Rêves. Leur défaite permet de récupérer de l'Essence.
+== Guerriers des rêves ==
 
-* '''Elder Hu''' — Un ancien sage qui fait tomber des anneaux sur l'arène. 3/10
-* '''Galien''' — Un guerrier avec une faux tournoyante qui poursuit ses adversaires. 5/10
-* '''Gorb''' — Un esprit flottant, il projette des pointes autour de lui. 2/10
-* '''Markoth''' — Un combattant protégé par un bouclier tournoyant, il attaque à distance. 6/10
-* '''Marmu''' — Une petite gardienne qui rebondit sans relâche vers le Chevalier. 4/10
-* '''No Eyes''' — Un esprit accompagné d'un chant inquiétant et de silhouettes qui traversent la salle. 4/10
-* '''Xero''' — Un guerrier suspendu au-dessus de sa tombe, entouré d'aiguillons qu'il lance à distance. 3/10
+Ces esprits se défient avec l’Aiguillon des Rêves et donnent de l’Essence après leur défaite.
 
-== Les variantes et les combats avancés ==
+{| border="1" cellpadding="6"
+! Boss !! Description !! Difficulté
+|-
+| [https://hollowknight.fandom.com/wiki/Elder_Hu Elder Hu] || Fait tomber des anneaux au sol en laissant des ouvertures pour les éviter. || 3/10
+|-
+| [https://hollowknight.fandom.com/wiki/Galien Galien] || Se bat avec une faux tournoyante qui suit le Chevalier. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Gorb Gorb] || Un esprit flottant qui lance des pointes autour de lui. || 2/10
+|-
+| [https://hollowknight.fandom.com/wiki/Markoth Markoth] || Protégé par un bouclier tournoyant, il envoie des aiguillons à distance. || 6/10
+|-
+| [https://hollowknight.fandom.com/wiki/Marmu Marmu] || Rebondit vers le Chevalier ; les coups d’aiguillon permettent de la repousser. || 4/10
+|-
+| [https://hollowknight.fandom.com/wiki/No_Eyes No Eyes] || Se déplace dans une salle traversée par des esprits, accompagnée de son chant. || 4/10
+|-
+| [https://hollowknight.fandom.com/wiki/Xero Xero] || Lance les aiguillons qui tournent autour de lui, au-dessus de sa tombe. || 3/10
+|}
 
-Ces rencontres reprennent un adversaire connu ou en proposent une version plus exigeante. Certaines se déroulent dans les rêves, d'autres se trouvent dans Hallownest ou à Godhome.
+== Variantes et combats avancés ==
 
-* '''Absolute Radiance''' — Une version de la Radiance poussée à son extrême, au sommet du Panthéon d'Hallownest. 10/10
-* '''Enraged Guardian''' — Le Gardien de Cristal revient avec des attaques plus rapides et plus douloureuses. 5/10
-* '''Failed Champion''' — Le Faux Chevalier devient un adversaire beaucoup plus vif dans ce combat de rêve. 7/10
-* '''Grey Prince Zote''' — Un Zote fantasmé, puissant et imprévisible. Ses maladresses deviennent cette fois vraiment dangereuses. 8/10
-* '''Hornet Sentinel''' — Hornet revient avec de nouveaux pièges et un rythme plus soutenu. Ce combat a lieux au frontières du royaume. 7/10
-* '''Lost Kin''' — Une version onirique de Broken Vessel, nettement plus pressante, ses attaques s'enchaine en boucle ne laissant absolument aucun répit. 7/10
-* '''Nightmare King Grimm''' — Le duel avec Grimm devient une chorégraphie impitoyable où chaque erreur coûte cher. 9/10
-* '''Pure Vessel''' — Une version du Réceptacle qui déploie toute sa maîtrise de l'aiguillon et de l'Âme. 9/10
-* '''Sisters of Battle''' — Les trois Seigneurs Mantes attaquent ensemble. Le rythme du premier duel prend une autre dimension. 8/10
-* '''Soul Tyrant''' — Le Maître de l'Âme accélère ses téléportations et ses enchaînements. 7/10
-* '''White Defender''' — Le rêve d'Ogrim fait revivre un chevalier au sommet de sa force. 7/10
-* '''Winged Nosk''' — Nosk prend son envol et oblige à surveiller les attaques venues du ciel. 6/10
+{| border="1" cellpadding="6"
+! Boss !! Description !! Difficulté
+|-
+| [https://hollowknight.fandom.com/wiki/Absolute_Radiance Absolute Radiance] || La Radiance du Panthéon d’Hallownest, avec un rythme et des enchaînements bien plus exigeants. || 10/10
+|-
+| [https://hollowknight.fandom.com/wiki/Enraged_Guardian Enraged Guardian] || Le Gardien de Cristal revient plus rapide et inflige davantage de dégâts. || 5/10
+|-
+| [https://hollowknight.fandom.com/wiki/Failed_Champion Failed Champion] || La version de rêve de False Knight, beaucoup plus mobile. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/Grey_Prince_Zote Grey Prince Zote] || Une version rêvée de Zote. Ses mouvements maladroits deviennent difficiles à anticiper. || 8/10
+|-
+| [https://hollowknight.fandom.com/wiki/Hornet_Sentinel Hornet Sentinel] || Le second combat de Hornet, aux Frontières du Royaume, ajoute des pièges de fil. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/Lost_Kin Lost Kin] || Le rêve de Broken Vessel, avec des attaques plus fréquentes et davantage de pression. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/Nightmare_King_Grimm Nightmare King Grimm] || Un duel très rapide qui laisse peu de place à l’erreur. || 9/10
+|-
+| [https://hollowknight.fandom.com/wiki/Pure_Vessel Pure Vessel] || Un Réceptacle au sommet de ses capacités, qui combine l’aiguillon, l’Âme et d’autres pouvoirs. || 9/10
+|-
+| [https://hollowknight.fandom.com/wiki/Sisters_of_Battle Sisters of Battle] || Les trois Seigneurs Mantes attaquent ensemble pendant la seconde partie du combat. || 8/10
+|-
+| [https://hollowknight.fandom.com/wiki/Soul_Tyrant Soul Tyrant] || Le Maître de l’Âme enchaîne plus rapidement ses téléportations et ses attaques. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/White_Defender White Defender] || Ogrim se voit à nouveau comme le grand chevalier qu’il était. || 7/10
+|-
+| [https://hollowknight.fandom.com/wiki/Winged_Nosk Winged Nosk] || Une variante volante de Nosk qui traverse l’arène en piqué. || 6/10
+|}
+
 
 == Deux faux boss ==
 
-Ces personnages ont droit à une mise en scène trompeuse, mais ne font pas partie des 47 combats.
+Ces personnages ont une mise en scène de boss, mais ne font pas partie des 47 combats.
 
-* '''The Hunter''' — Son apparence et son entrée en scène font craindre un duel, pourtant le Chasseur ne nous affronte pas et nous donne son journal de chasse.
-* '''Tiso''' — Son apparition à Godhome laisse espérer un combat, interrompu avant même de commencer.
+* '''The Hunter''' : au moment de remettre sa Marque, le Chasseur laisse croire qu’un affrontement va commencer.
+* '''Tiso''' : apparaît brièvement à Godhome, sans que le Chevalier puisse le combattre.
+
+Pour savoir lesquels comptent réellement dans le compteur de partie, voir [[112%|112 %]]. Les variantes de rêve ne donnent pas toutes un point séparé.
 
 == Sources ==
 
-* [https://hollowknight.fandom.com/wiki/Category:Bosses_(Hollow_Knight) Catégorie des boss — Hollow Knight Wiki sur Fandom]
-* [https://hollowknight.wiki/w/Bosses_(Hollow_Knight) Liste des boss — Hollow Knight Wiki]
-* [https://hollowknight.wiki/w/Hall_of_Gods Hall of Gods — Hollow Knight Wiki]
+* [https://hollowknight.fandom.com/wiki/Category%3ABosses_(Hollow_Knight) Catégorie des boss]
+* [https://hollowknight.fandom.com/wiki/Hall_of_Gods Salle des Dieux et variantes]
+
+
+Page du projet reprise et corrigée : [https://github.com/Florianp-04/TP2_R103/wiki/Boss Boss].
+
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
