@@ -1,24 +1,43 @@
-= Le Chevalier (Hollow Knight) =
+= Le Chevalier =
 
-== Description du personnage ==
+Le Chevalier est le personnage que l’on incarne dans ''Hollow Knight''. Il arrive à Dirtmouth, puis descend dans les ruines d’Hallownest. Il ne parle pas : on découvre le royaume à travers les rencontres et l’exploration.
 
-Le Knight (le Chevalier) est le protagoniste que le joueur incarne dans ce jeu. Il est l'élément déclencheur de toute l'histoire. [https://www.google.com/search?kgmid=%2Fg%2F11qpy1l3cs&q=Le+Chevalier Le Chevalier] est représenté sous les traits d'un très petit personnage arborant une cape gris foncé et un masque blanc. Ce dernier est surmonté de grandes cornes qui pointent vers le haut avant de se recourber vers l'intérieur, et possède deux grands trous noirs en guise d'yeux. Pour se défendre, notre petit personnage est équipé d'une petite épée appelée un '''aiguillon'''.
+== Apparence et équipement ==
 
-== Progression et capacités ==
+C’est un petit personnage vêtu d’une cape sombre. Sa coquille blanche porte deux cornes et laisse apparaître deux yeux noirs. Son arme est un '''aiguillon''', que le Forgeron peut améliorer au cours de la partie.
 
-Durant son aventure, le joueur découvre l'histoire du monde qui l'entoure au fil de son exploration. Le Chevalier débloque également plusieurs capacités de mouvement, telles qu'une ruée simple, une ruée ardente plus longue, un double saut, l'aptitude à s'accrocher aux murs pour sauter, et enfin la capacité de nager dans l'acide.
+La santé est représentée par des '''masques'''. Les coups portés à l’aiguillon remplissent la réserve d’'''Âme''', utilisée pour se soigner ou lancer des sorts. Dépenser toute cette réserve au combat laisse donc moins de possibilités de soin.
 
-À cela s'ajoutent des sorts magiques, comme la projection d'une boule d'énergie ('''l'Esprit vengeur'''), un plongeon destructeur vers le bas, ainsi qu'une libération d'énergie vers le haut.
+== Progression ==
 
-== Équipement et objets de collection ==
+Les premières galeries se parcourent avec les mouvements de base. La ruée, la Griffe de mante et les autres capacités permettent ensuite de franchir de nouveaux obstacles et de revenir dans les anciennes zones.
 
-Pendant son périple, le Chevalier peut récupérer plusieurs sortes d'artefacts :
+Le Cœur de cristal donne une longue ruée horizontale, les Ailes du monarque ajoutent un saut et la Larme d’Isma protège de l’acide. Le détail de leurs emplacements se trouve sur [[Capacites-et-sorts|la page des capacités et sorts]].
 
-* '''Les fragments de masque''' : ils permettent d'augmenter la santé maximale en ajoutant des réceptacles de vie (cœurs).
-* '''Les fragments de receptacle''' : ils augmentent la capacité maximale d'Âme, l'énergie essentielle qui permet de lancer des sorts ou de se focaliser pour régénérer ses cœurs.
-* '''Les charmes''' : ces objets octroient des capacités spéciales très utiles, permettant par exemple de se régénérer plus rapidement, ou encore de frapper plus loin ou plus fort avec l'aiguillon.
+== Les objets qui renforcent le Chevalier ==
+
+* '''Fragments de masque''' : quatre fragments ajoutent un masque permanent, jusqu’à neuf masques de base.
+* '''Fragments de réceptacle''' : trois fragments forment une réserve d’Âme supplémentaire.
+* '''Minerais pâles''' : avec des Géos, ils servent aux dernières améliorations de l’aiguillon.
+* '''Charmes''' : ils changent la portée, les soins, les sorts ou d’autres aspects du jeu, dans la limite des encoches disponibles.
+
+Les listes sont sur [[Objets|Objets]] et [[Charmes|Charmes]].
+
+== Ses origines ==
+
+'''Révélations sur l’histoire :''' le Chevalier est un Réceptacle, enfant du Roi Pâle et de la Dame Blanche, né dans les Abysses avec le Vide en lui. Il appartient à la même fratrie que le Hollow Knight enfermé dans l’Œuf Noir.
+
+Son lien avec Hornet et la raison d’être des Réceptacles sont expliqués dans [[Lore|l’histoire d’Hallownest]].
 
 == Sources ==
-* [https://www.google.com/imgres?q=knight%20hollow%20knight&imgurl=https%3A%2F%2Fstatic.wikia.nocookie.net%2Fheros%2Fimages%2F7%2F7e%2FHollowVessel.png%2Frevision%2Flatest%3Fcb%3D20210710153257%26path-prefix%3Dfr&imgrefurl=https%3A%2F%2Fheros.fandom.com%2Ffr%2Fwiki%2FLe_chevalier_(Hollow_Knight)&docid=QiaPPH3TixI62M&tbnid=q94V6JSLBdsuZM&vet=12ahUKEwjd78X8z8iXAxX0hP0HHc78AwUQnPAOegQIMRAA..i&w=1070&h=1461&hcb=2&ved=2ahUKEwjd78X8z8iXAxX0hP0HHc78AwUQnPAOegQIMRAA photo du Chevalier] 
-* [https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTy4cJxRpfZgF2dXVaUVFskxFmCkT09JAWm1QLRyAKag&s=10 image de fragments de receptacle]
-* [https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMHOZ9xgzw6PdZPR_8khPA-IKFMN62Y_pObKK-FGqLPg&s=10 image de fragments de masque]
+
+* [https://hollowknight.fandom.com/wiki/Knight Le Chevalier, santé et Âme]
+* [https://hollowknight.fandom.com/wiki/Nail L’aiguillon]
+* [https://hollowknight.fandom.com/wiki/Vessels Les Réceptacles]
+* [https://hollowknight.fandom.com/wiki/Category%3ASpells_and_Abilities_(Hollow_Knight) Les capacités]
+
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
