@@ -1,30 +1,40 @@
 = Hornet =
 
-Hornet est un personnage présent dans le jeu ''Hollow Knight''.
-Elle est présentée de différentes façons et plusieurs fois.
+Hornet traverse les ruines d’Hallownest armée d’une aiguille et d’un fil. Elle observe le Chevalier avant de l’affronter, puis son rôle change à mesure qu’elle comprend ce qu’il peut accomplir.
 
-== Première rencontre : Vertchemin ==
+'''Attention : la dernière partie de cette page révèle ses origines et son rôle dans les fins.'''
 
-La première fois que nous pouvons la rencontrer, elle se trouve dans la zone de '''Vertchemin''', alors qu'elle cherche à nous fuir, avant que nous la rattrapions.
-Après qu'elle se soit arrêter en nous defiant de passer, elle est le deuxième boss principal du jeu. Elle offre un combat stratégique avec plusieurs attaques nouvelles pour un joueur débutant.
+== Première rencontre à Vertchemin ==
 
-Une fois vaincu, nous obtenons notre première compétence, le '''Manteau de l'aile de papillon''', qui permet d'effectuer une ruée en avant, ce qui augmente la mobilité de façon conséquente.
+On l’aperçoit à plusieurs reprises dans Greenpath. Elle s’éloigne à notre approche, jusqu’au moment où elle barre le passage et engage le combat.
 
-== Deuxième rencontre : Frontières du Royaume ==
+Cette première version, '''Hornet Protector''', utilise son aiguille, des sauts et des attaques de fil. Après sa défaite, le Chevalier récupère le '''Manteau des ailes de papillon''' sur le corps d’un Réceptacle. Cette capacité permet de faire une ruée au sol ou dans les airs.
 
-Nous reverrons ensuite Hornet aux '''Frontières du Royaume''', où nous allons encore une fois l'affronter dans un combat. Cette fois-ci, elle est à sa puissance maximale, plus forte que jamais auparavant. Elle montre de nouvelles techniques qui rajoute de la difficulté pour la vaincre.
+== Le second combat ==
 
-Une fois vaincu, elle avoue qu'elle protège simplement '''Hollownest''', et qu'elle sait désormais que nous sommes assez puissance pour continuer notre aventure. Nous recupérons la '''Marque du roi''', avant d'être pris sous l'effondrement de la Carapace où Hornet va être amicale et nous sauver.
+Hornet attend ensuite aux '''Frontières du Royaume''', près de la Carapace rejetée. Sous le nom de '''Hornet Sentinel''', elle attaque plus vite et ajoute des pièges de fil dans l’arène.
 
-== Famille et révélations ==
+Une fois le combat gagné, on peut entrer dans la carapace et obtenir la '''Marque du roi'''. Lorsque le passage s’effondre, Hornet revient sauver le Chevalier.
 
-Dans le cas où '''Herrah la Bête''' a été vaincu après l'obtention de la Marque du roi, nous pouvons voir Hornet pleurer la mort de sa mère.
+Ces deux combats sont aussi présentés sur [[Boss|la page des boss]].
 
-Nous pouvons découvrir plus tard que Hornet est notre demi-soeur, fille du '''Roi Pâle''', comme nous.
+== Sa famille et ses choix ==
 
-== Notes ==
+Hornet est la fille du '''Roi Pâle''' et d’'''Herrah la Bête'''. Elle est donc la demi-sœur du Chevalier et du Hollow Knight. Elle n’est pas un Réceptacle et n’est pas faite de Vide.
 
-* [https://hollowknight.fandom.com/wiki/Hornet '''Hornet''']
-* [https://hollowknight.fandom.com/wiki/Hallownest '''Hallownest''' : Zone où toute l'histoire se déroule.]
-* [https://hollowknight.fandom.com/wiki/Herrah '''Herrah la Bête''' : L'un des trois rêveurs qui scellent l'infection [3]]
-* [https://hollowknight.fandom.com/wiki/Infection '''L'infection''' : Maladie qui circule dans Hallownest]
+Si le second duel a eu lieu avant la disparition d’Herrah, on peut retrouver Hornet auprès de sa mère après avoir brisé son sceau. C’est un des rares moments où elle laisse paraître son chagrin.
+
+Après l’obtention du Cœur du Vide, Hornet peut intervenir contre le Hollow Knight. Ce que le Chevalier fait pendant cette intervention change la fin de la partie. Les différentes issues sont expliquées sur [[Lore|la page Lore]].
+
+== Sources ==
+
+* [https://hollowknight.fandom.com/wiki/Hornet Hornet]
+* [https://hollowknight.fandom.com/wiki/Mothwing_Cloak Manteau des ailes de papillon]
+* [https://hollowknight.fandom.com/wiki/King%27s_Brand Marque du roi]
+* [https://hollowknight.fandom.com/wiki/Endings_(Hollow_Knight) Les fins]
+
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
