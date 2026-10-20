@@ -1,10 +1,5 @@
-### Documentation
+### Arborescence
 
-- [Accueil](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
-
-### Utilisation
-
-- [Guide utilisateur](Guide-utilisateur)
-- [FAQ](FAQ)
+- [Accueil](Hollow Knight)
+- [Personnages](Personnages)
+- [Boss](Boss)
