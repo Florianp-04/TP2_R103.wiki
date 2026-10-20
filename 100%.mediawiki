@@ -1,0 +1,123 @@
+= Tous les succès de Hollow Knight =
+
+Finir une partie à '''112 %''' ne suffit pas à obtenir tous les succès de ''Hollow Knight''. Certains demandent une nouvelle partie, un temps limité ou un choix différent pendant une quête.
+
+Le détail du compteur se trouve sur [[112%|la page 112 %]]. Cette page rassemble les '''63 succès PC/Xbox'''. Les trophées PlayStation ont une liste différente.
+
+'''Pour cocher un objectif :''' ouvrez l’éditeur, remplacez ☐ par ☑ et enregistrez. Ces symboles ne sont pas cliquables. La progression enregistrée sur cette page sera visible par tous ; gardez une copie à part pour un suivi personnel.
+
+'''Attention : cette page révèle des quêtes, des choix et les fins du jeu.'''
+
+== Avant de commencer ==
+
+* '''Plusieurs parties sont nécessaires pour tous les succès PC/Xbox.''' Purity et Happy Couple, Rivalry et Neglect, ainsi que Ritual et Banishment demandent des choix incompatibles sur une même sauvegarde.
+* Obtenez la fin '''The Hollow Knight avant le Cœur du Vide''' si vous voulez toutes les fins du jeu de base sur cette sauvegarde. Après l’obtention du charme, cette première fin n’est plus accessible.
+* Pour Rivalry et Dark Romance, sauvez Zote à Greenpath avant d’obtenir la Griffe de mante, puis à Deepnest. Battez-le ensuite au Colisée ; Grey Prince Zote devient accessible par la suite.
+* Le bannissement de la Troupe Grimm permet lui aussi d’atteindre 112 %. Il n’est pas nécessaire de choisir le rituel pour compléter le compteur.
+* Après une fin, on peut reprendre la sauvegarde avant le combat final et continuer à explorer. Pour les succès de pourcentage, il faut obtenir une fin après avoir atteint le seuil demandé.
+* Les ennemis facultatifs et certaines entrées spéciales ne sont pas tous exigés pour la Marque du Chasseur : suivez les entrées requises du Journal plutôt que de compter tous les boss du jeu.
+
+== Les 63 succès PC/Xbox et quêtes Switch ==
+
+Les noms sont ceux de la liste anglaise de Fandom ; les conditions sont expliquées en français.
+
+=== Collection et exploration ===
+
+* ☐ '''Charmed''' — Obtenir un premier charme.
+* ☐ '''Enchanted''' — Posséder 20 charmes.
+* ☐ '''Blessed''' — Posséder les 40 charmes, puis acheter la Bénédiction de Salubra.
+* ☐ '''Protected''' — Ramasser 4 fragments de masque.
+* ☐ '''Masked''' — Ramasser les 16 fragments de masque.
+* ☐ '''Soulful''' — Ramasser 3 fragments de réceptacle.
+* ☐ '''Worldsoul''' — Ramasser les 9 fragments de réceptacle.
+* ☐ '''Grubfriend''' — Libérer 23 larves.
+* ☐ '''Metamorphosis''' — Libérer les 46 larves.
+* ☐ '''Connection''' — Ouvrir la moitié des stations de Coléoptère requises par le succès.
+* ☐ '''Hope''' — Ouvrir les stations nécessaires et découvrir le Nid des Coléoptères.
+* ☐ '''Cartographer''' — Acheter les cartes de toutes les régions cartographiées.
+* ☐ '''Keen Hunter''' — Enregistrer toutes les espèces requises dans le Journal du Chasseur.
+* ☐ '''True Hunter''' — Compléter les notes requises et récupérer la Marque du Chasseur.
+
+=== Boss du jeu de base ===
+
+* ☐ '''Falsehood''' — Battre False Knight.
+* ☐ '''Strength''' — Battre Failed Champion.
+* ☐ '''Test of Resolve''' — Battre Hornet à Greenpath.
+* ☐ '''Proof of Resolve''' — Battre Hornet à Kingdom’s Edge.
+* ☐ '''Illumination''' — Battre Soul Master.
+* ☐ '''Mortality''' — Battre Soul Tyrant.
+* ☐ '''Release''' — Battre Broken Vessel.
+* ☐ '''Peace''' — Battre Lost Kin.
+* ☐ '''Honour''' — Battre Dung Defender.
+* ☐ '''Respect''' — Battre Mantis Lords.
+* ☐ '''Obsession''' — Battre The Collector.
+* ☐ '''Execution''' — Battre Traitor Lord.
+* ☐ '''Rivalry''' — Battre Zote au Colisée des Fous.
+
+=== Rêves et Rêveurs ===
+
+* ☐ '''Attunement''' — Atteindre 600 Essences.
+* ☐ '''Awakening''' — Atteindre 1 800 Essences et faire éveiller l’Aiguillon des Rêves par la Voyante.
+* ☐ '''Ascension''' — Atteindre 2 400 Essences et écouter les derniers mots de la Voyante.
+* ☐ '''Teacher''' — Briser le sceau de Monomon l’Érudite.
+* ☐ '''Watcher''' — Briser le sceau de Lurien le Veilleur.
+* ☐ '''Beast''' — Briser le sceau d’Herrah la Bête.
+
+=== Rencontres et quêtes ===
+
+* ☐ '''Neglect''' — Laisser mourir Zote à Greenpath, puis revenir frapper sa coquille.
+* ☐ '''Witness''' — Rejoindre Quirrel au lac Bleu et partager son dernier moment.
+* ☐ '''Purity''' — Tuer le Forgeron avec l’Aiguillon pur après sa dernière amélioration.
+* ☐ '''Happy Couple''' — Épargner le Forgeron, puis lui rendre visite chez Sheo après avoir appris la technique de celui-ci.
+* ☐ '''Solace''' — Terminer la livraison de la Fleur délicate pour la Pleureuse Grise et retourner la voir.
+* ☐ '''Void''' — Obtenir le Cœur du Vide dans les Abysses.
+
+=== Épreuves et défis ===
+
+* ☐ '''Warrior''' — Réussir l’Épreuve du Guerrier.
+* ☐ '''Conqueror''' — Réussir l’Épreuve du Conquérant.
+* ☐ '''Fool''' — Réussir l’Épreuve du Fou.
+* ☐ '''Completion''' — Atteindre au moins 100 % de progression, puis terminer le jeu.
+* ☐ '''Speed Completion''' — Atteindre au moins 100 % et terminer le jeu en moins de 20 heures.
+* ☐ '''Speedrun 1''' — Terminer le jeu en moins de 10 heures.
+* ☐ '''Speedrun 2''' — Terminer le jeu en moins de 5 heures.
+* ☐ '''Steel Soul''' — Terminer le jeu en mode Âme d’acier.
+* ☐ '''Steel Heart''' — Atteindre au moins 100 %, puis terminer le jeu en mode Âme d’acier.
+
+=== Fins du jeu de base ===
+
+* ☐ '''The Hollow Knight''' — Terminer le jeu en remplaçant le Hollow Knight, sans posséder le Cœur du Vide.
+* ☐ '''Sealed Siblings''' — Avec le Cœur du Vide, vaincre le Hollow Knight sans entrer dans son rêve lorsque Hornet l’immobilise.
+* ☐ '''Dream No More''' — Avec le Cœur du Vide, entrer dans le rêve du Hollow Knight pendant l’intervention de Hornet, puis vaincre la Radiance.
+* ☐ '''Passing of the Age''' — Terminer les sept rencontres de Mister Mushroom dans le bon ordre, avec Spore Shroom, puis obtenir une fin.
+
+=== Hidden Dreams ===
+
+* ☐ '''Memory''' — Battre White Defender.
+* ☐ '''Dark Romance''' — Battre Grey Prince Zote.
+
+=== The Grimm Troupe ===
+
+* ☐ '''Grand Performance''' — Battre Troupe Master Grimm.
+* ☐ '''Ritual''' — Battre Nightmare King Grimm et achever le rituel.
+* ☐ '''Banishment''' — Suivre la proposition de Brumm et bannir la Troupe Grimm.
+
+=== Godmaster ===
+
+* ☐ '''Brotherhood''' — Réussir le Panthéon du Maître.
+* ☐ '''Inspiration''' — Réussir le Panthéon de l’Artiste.
+* ☐ '''Focus''' — Réussir le Panthéon du Sage.
+* ☐ '''Soul & Shade''' — Réussir le Panthéon du Chevalier.
+* ☐ '''Embrace the Void''' — Réussir le Panthéon d’Hallownest, jusqu’à Absolute Radiance.
+* ☐ '''Pure Completion''' — Atteindre 112 % de progression, puis obtenir une fin.
+
+
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Achievements_(Hollow_Knight) Hollow Knight Wiki — Fandom]
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
