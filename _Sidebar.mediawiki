@@ -1,5 +1,5 @@
 ### Arborescence
 
-- [Accueil](Hollow Knight)
+- [Accueil](Home)
 - [Personnages](Personnages)
 - [Boss](Boss)
