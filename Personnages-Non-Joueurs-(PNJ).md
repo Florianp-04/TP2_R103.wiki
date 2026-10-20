@@ -1,23 +1,23 @@
-# 🦋 PNJ de Hollow Knight
+# PNJ de Hollow Knight
  
-Petit répertoire des **personnages non-joueurs (PNJ)** de *Hollow Knight*, classés par catégorie, tels qu'ils sont présentés sur le wiki communautaire.
+Petit répertoire des **personnages non-joueurs (PNJ)** de *Hollow Knight*, classés par catégorie, les noms anglais seront conservés pour question de facilité.
  
 > Source : [Category:NPCs (Hollow Knight) – Hollow Knight Wiki (Fandom)](https://hollowknight.fandom.com/wiki/Category:NPCs_(Hollow_Knight))
  
 ---
  
-## 📑 Sommaire
+## Sommaire
  
-- [Marchands](#-marchands)
-- [Maîtres du Clou](#-maîtres-du-clou)
-- [Voyageurs](#-voyageurs)
-- [PNJ de quêtes](#-pnj-de-quêtes)
-- [Focus : Zote le Puissant](#-focus--zote-le-puissant)
+- [Merchants](#-Merchants)
+- [Nailmasters](#-Nailmasters)
+- [Wanderers](#-Wanderers)
+- [Quest NPCs](#-Quest NPCs)
+- [Focus : Zote the Mighty](#-Zoom sur : Zote the Mighty)
 - [Focus : les Cinq Grands Chevaliers](#-focus--les-cinq-grands-chevaliers)
 - [Crédits et licence](#-crédits-et-licence)
 ---
  
-## 🛒 Marchands
+## Merchants
  
 PNJ qui offrent des services ou des biens au Chevalier en échange de Geo ou d'autres objets.
  
@@ -39,7 +39,7 @@ PNJ qui offrent des services ou des biens au Chevalier en échange de Geo ou d'a
  
 ---
  
-## ⚔️ Maîtres du Clou
+## Nailmasters
  
 Maîtres légendaires des Arts du Clou, prêts à transmettre leur savoir à de nouveaux élèves.
  
@@ -51,7 +51,7 @@ Maîtres légendaires des Arts du Clou, prêts à transmettre leur savoir à de 
  
 ---
  
-## 🧭 Voyageurs
+## Wanderers
  
 PNJ que l'on croise à plusieurs endroits et qui se déplacent à travers Hallownest.
  
@@ -67,7 +67,7 @@ PNJ que l'on croise à plusieurs endroits et qui se déplacent à travers Hallow
  
 ---
  
-## 🗝️ PNJ de quêtes
+## Quest NPCs
  
 PNJ qui demandent au Chevalier de venir les chercher ou de leur rendre service.
  
@@ -85,7 +85,7 @@ PNJ qui demandent au Chevalier de venir les chercher ou de leur rendre service.
  
 ---
  
-## 🤡 Focus : Zote le Puissant
+## Zoom sur : Zote le Puissant
  
 Voyageur venu d'au-delà de Hallownest pour « tenir une promesse » qui s'avère être une promesse de gloire… pour lui-même. Il a baptisé son clou *Life Ender*, mais celui-ci est en bois de coquille et **n'inflige aucun dégât**. Il se prétend le plus grand guerrier du royaume alors qu'on le retrouve sans cesse coincé par des ennemis faibles.
  
