@@ -6,7 +6,6 @@ Nous y présentons les personnages rencontrés pendant l'aventure, les boss à a
 
 ## Les pages du wiki
 
-- [Personnages](Personnages) : une présentation des personnages du jeu.
 - [Zoom sur le chevalier](Chevalier) : une page sur le personnage que nous incarnons et sa place dans Hallownest.
 - [Zoom sur Hornet](Hornet) : ses rencontres avec le Chevalier, ses combats et son histoire.
 - [Boss](Boss) : la liste des boss et de leurs variantes, accompagnés d'une courte description et d'une note de difficulté sur 10.
