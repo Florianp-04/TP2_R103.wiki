@@ -1,4 +1,4 @@
-'''NPCs (Hollow Knight)''' regroupe les personnages non-joueurs de ''Hollow Knight'', classés par catégorie, tels qu'ils sont présentés sur le [https://hollowknight.fandom.com/wiki/Category:NPCs_(Hollow_Knight) Hollow Knight Wiki].
+'''NPCs (Hollow Knight)''' regroupe les personnages non-joueurs de ''Hollow Knight'', classés par catégorie, tels qu'ils sont présentés sur le [https://hollowknight.fandom.com/wiki/Category:NPCs_(Hollow_Knight) Hollow Knight Wiki], les noms sont conservés en anglais pour des raisons de simplicité.
 
 __TOC__
 
@@ -66,7 +66,7 @@ NPCs que l'on croise à plusieurs endroits et qui se déplacent à travers Hallo
 |-
 | '''Tiso''' || Guerrier voyageur
 |-
-| '''Zote the Mighty''' || Voyageur fanfaron (voir [[#Zote_the_Mighty|le focus]])
+| '''Zote the Mighty''' || Voyageur fanfaron (voir la section « Zote the Mighty » plus bas)
 |}
 
 == Quest NPCs ==
@@ -81,7 +81,7 @@ NPCs qui demandent au Knight de venir les chercher ou de leur rendre service.
 |-
 | '''Dreamers''' || Les trois gardiens liés au sceau de Hallownest
 |-
-| '''Grey Mourner''' || Alias de Ze'mer (voir [[#The_Five_Great_Knights|les Five Great Knights]])
+| '''Grey Mourner''' || Alias de Ze'mer (voir la section « The Five Great Knights » plus bas)
 |-
 | '''Grubfather''' || Récompense le Knight pour les Grubs sauvés
 |-
