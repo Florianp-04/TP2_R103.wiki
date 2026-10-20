@@ -17,3 +17,6 @@ Pendant son périple, le Chevalier peut récupérer plusieurs sortes d'artefacts
 * '''Les fragments de masque''' : ils permettent d'augmenter la santé maximale en ajoutant des réceptacles de vie (cœurs).
 * '''Les fragments de réceptacle''' : ils augmentent la capacité maximale d'Âme, l'énergie essentielle qui permet de lancer des sorts ou de se focaliser pour régénérer ses cœurs.
 * '''Les charmes''' : ces objets octroient des capacités spéciales très utiles, permettant par exemple de se régénérer plus rapidement, ou encore de frapper plus loin ou plus fort avec l'aiguillon.
+
+== Sources ==
+* [url espace le nom que tu veux donner a la source]
