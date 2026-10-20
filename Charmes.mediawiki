@@ -1,0 +1,43 @@
+= Les charmes =
+
+Les charmes modifient les capacités du Chevalier. On les équipe sur un banc, dans la limite des encoches disponibles. On commence avec trois encoches et on peut en avoir onze.
+
+La collection compte '''40 emplacements'''. Certaines formes remplacent un charme déjà obtenu : les versions fragiles et incassables ne comptent donc pas deux fois. Voici une sélection pour découvrir leur fonctionnement.
+
+{| border="1" cellpadding="6"
+! Charme !! Encoches !! Effet !! Où le trouver
+|-
+| [https://hollowknight.fandom.com/wiki/Wayward_Compass Wayward Compass] || 1 || Affiche la position du Chevalier sur la carte. || Iselda, à Dirtmouth : 220 Géos.
+|-
+| [https://hollowknight.fandom.com/wiki/Gathering_Swarm Gathering Swarm] || 1 || Ramasse les Géos laissés au sol autour du Chevalier. || Sly : 300 Géos.
+|-
+| [https://hollowknight.fandom.com/wiki/Shaman_Stone Shaman Stone] || 3 || Augmente les dégâts des sorts. || Salubra : 220 Géos.
+|-
+| [https://hollowknight.fandom.com/wiki/Grubsong Grubsong] || 1 || Donne de l’Âme lorsque le Chevalier subit des dégâts. || Grubfather, après avoir sauvé 10 larves.
+|-
+| [https://hollowknight.fandom.com/wiki/Fragile_Strength Fragile Strength] || 3 || Renforce les coups ordinaires d’aiguillon ; se brise à la mort. || Leg Eater : 600 Géos.
+|-
+| [https://hollowknight.fandom.com/wiki/Quick_Slash Quick Slash] || 3 || Permet d’enchaîner plus vite les coups d’aiguillon. || Galeries cachées sous la maison d’Oro, aux Frontières du Royaume.
+|-
+| [https://hollowknight.fandom.com/wiki/Longnail Longnail] || 2 || Augmente la portée de l’aiguillon. || Salubra : 300 Géos.
+|-
+| [https://hollowknight.fandom.com/wiki/Mark_of_Pride Mark of Pride] || 3 || Augmente davantage la portée de l’aiguillon. || Coffre du village des Mantes, accessible après Mantis Lords.
+|-
+| [https://hollowknight.fandom.com/wiki/Quick_Focus Quick Focus] || 3 || Accélère les soins par concentration. || Salubra : 800 Géos.
+|-
+| [https://hollowknight.fandom.com/wiki/Dream_Wielder Dream Wielder] || 1 || Accélère l’Aiguillon des Rêves et augmente l’Âme qu’il récupère. || La Voyante : récompense de 500 Essences.
+|-
+| [https://hollowknight.fandom.com/wiki/Grimmchild Grimmchild] || 2 || Compagnon du rituel de Grimm ; ses attaques apparaissent après sa première amélioration. || Donné par Grimm après l’invocation de la troupe, puis amélioré pendant la quête.
+|-
+| [https://hollowknight.fandom.com/wiki/Void_Heart Void Heart] || 0 || Unifie le Vide et ouvre l’accès à d’autres fins ; reste équipé. || Équiper Kingsoul et retrouver le souvenir du lieu de naissance dans les Abysses.
+|}
+
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Category:Charms Hollow Knight Wiki — Fandom]
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
