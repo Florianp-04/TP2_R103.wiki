@@ -7,10 +7,10 @@ Nous y présentons les personnages rencontrés pendant l'aventure, les boss à a
 ## Les pages du wiki
 
 - [Personnages](Personnages) : une présentation des personnages du jeu.
-- [Zoom sur le chevalier](Zoom-sur-le-chevalier) : une page sur le personnage que nous incarnons et sa place dans Hallownest.
-- [Zoom sur Hornet](Zoom-sur-Hornet) : ses rencontres avec le Chevalier, ses combats et son histoire.
+- [Zoom sur le chevalier](Chevalier) : une page sur le personnage que nous incarnons et sa place dans Hallownest.
+- [Zoom sur Hornet](Hornet) : ses rencontres avec le Chevalier, ses combats et son histoire.
 - [Boss](Boss) : la liste des boss et de leurs variantes, accompagnés d'une courte description et d'une note de difficulté sur 10.
-- [Personnages Non Joueurs (PNJ)](Personnages-Non-Joueurs-%28PNJ%29) : les habitants que l'on croise au cours de l'exploration, qu'ils soient marchands, alliés ou simples voyageurs.
+- [Personnages Non Joueurs (PNJ)](PNJ) : les habitants que l'on croise au cours de l'exploration, qu'ils soient marchands, alliés ou simples voyageurs.
 
 Vous pouvez retrouver ces pages dans le menu à droite et revenir ici avec le lien **Accueil**.
 
