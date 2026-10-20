@@ -1,0 +1,40 @@
+= Les objets =
+
+On ramasse beaucoup d’objets pendant l’exploration. Certains ouvrent un passage, d’autres améliorent le Chevalier ou se revendent.
+
+{| border="1" cellpadding="6"
+! Objet !! Utilité
+|-
+| Carte et plume || Les cartes de Cornifer donnent les repères d’une zone. La plume permet de les compléter en se reposant sur un banc.
+|-
+| Clés simples || Ouvrent plusieurs accès verrouillés. Chaque clé disparaît après utilisation.
+|-
+| Autres clés || La Clé du marchand, la Clé élégante et la Clé de l’amour servent à des accès ou services précis.
+|-
+| Lanterne || Vendue par Sly, elle éclaire les passages sombres.
+|-
+| Passe du tramway || Permet d’utiliser les tramways d’Hallownest.
+|-
+| Fragments de masque || Quatre fragments donnent un masque de vie supplémentaire. Il y en a seize à trouver.
+|-
+| Fragments de réceptacle || Trois fragments ajoutent une réserve d’Âme. Il y en a neuf au total.
+|-
+| Minerai pâle || Sert à améliorer l’aiguillon chez le Forgeron, avec des Géos. Six minerais sont disponibles.
+|-
+| Reliques || Les journaux, sceaux, idoles et œufs arcaniques se vendent à Lemm, dans la Cité des Larmes.
+|-
+| Œufs rances || Jiji les accepte pour rappeler l’Ombre du Chevalier en mode normal.
+|-
+| Fleur délicate || Objet de quête à transporter sans subir de dégâts.
+|}
+
+Pour savoir ce qui augmente le compteur de sauvegarde, consultez [[112%|la page 112 %]]. Tous les objets ramassés n’ajoutent pas un pourcent.
+
+== Source ==
+
+[https://hollowknight.fandom.com/wiki/Category:Items_(Hollow_Knight) Hollow Knight Wiki — Fandom]
+
+
+== Navigation ==
+
+[[Home|Accueil]] · [[Zone|Zones]] · [[Chevalier|Chevalier]] · [[Hornet|Hornet]] · [[PNJ|PNJ]] · [[Boss|Boss]] · [[Charmes|Charmes]] · [[Capacites-et-sorts|Capacités et sorts]] · [[Objets|Objets]] · [[100%|Succès]] · [[112%|112 %]] · [[Lore|Histoire]]
