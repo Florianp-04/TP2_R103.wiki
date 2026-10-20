@@ -4,7 +4,8 @@ Bienvenue sur le wiki du '''TP2_R103'''. Nous y présentons les personnages, les
 
 == Découvrir le jeu ==
 
-* [[Chevalier|Le Chevalier]] et [[Hornet|Hornet]] : les deux personnages au centre de l’aventure.
+* [[Chevalier|Le Chevalier]] : le personnage au centre de l’aventure.
+* [[Hornet|Hornet]] : un autre personnage culte qui a aujourd'hui son propre jeu
 * [[PNJ|Les PNJ]] : les habitants et les services que l’on rencontre.
 * [[Zone|Les zones]] : un résumé des lieux à explorer.
 * [[Boss|Les boss]] : les combats et une difficulté indicative.
